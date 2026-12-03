@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="id">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="description" content="Portofolio pribadi Syamsul, Pengembang Full-Stack" />
+		<meta property="og:title" content="Syamsul — Portofolio" />
+		<meta property="og:description" content="Portofolio pribadi Syamsul, Pengembang Full-Stack" />
+		<meta property="og:url" content="https://boundless.my.id" />
+		<meta property="og:site_name" content="Syamsul" />
+		<meta name="theme-color" content="#0d9488" />
+		<link rel="icon" href="%sveltekit.assets%/favicon.ico" />
+		<link rel="manifest" href="%sveltekit.assets%/manifest.webmanifest" />
+		<script>
+			// Tema awal sebelum paint (default system, key "theme")
+			try {
+				var t = localStorage.getItem('theme');
+				if (t === 'dark' || (!t || t === 'system') && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+					document.documentElement.classList.add('dark');
+				}
+			} catch (e) {}
+		</script>
+		%sveltekit.head%
+	</head>
+	<body class="font-sans" data-sveltekit-preload-data="hover">
+		<div style="display: contents">%sveltekit.body%</div>
+	</body>
+</html>
