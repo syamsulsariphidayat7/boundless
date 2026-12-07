@@ -13,7 +13,7 @@
 
 	/**
 	 * HorizontalProjects (port) — section Karya pinned: track digeser X
-	 * mengikuti progress scroll section (h-[165vh], sticky 100vh).
+	 * mengikuti progress scroll section (h-[165vh], sticky 100dvh).
 	 * Fallback grid biasa untuk prefers-reduced-motion.
 	 */
 	let section: HTMLElement | null = $state(null);
@@ -95,7 +95,7 @@
 	</section>
 {:else}
 	<section id="work" bind:this={section} class="relative h-[165vh]">
-		<div class="sticky top-0 flex h-screen flex-col justify-center overflow-hidden pt-24">
+		<div class="sticky top-0 flex h-dvh flex-col justify-center overflow-hidden pt-24">
 			<div
 				aria-hidden="true"
 				class="cyber-grid pointer-events-none absolute inset-0 opacity-30 [mask-image:radial-gradient(ellipse_at_center,black,transparent_75%)]"

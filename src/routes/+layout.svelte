@@ -40,7 +40,7 @@
 <Scanlines />
 <div aria-hidden="true" class="noise pointer-events-none fixed inset-0 z-[15] opacity-[0.035]"></div>
 <Navbar />
-<main class="relative z-10 min-h-screen pb-20 md:pb-0">
+<main class="relative z-10 min-h-dvh pb-20 md:pb-0">
 	{@render children()}
 </main>
 <Footer />

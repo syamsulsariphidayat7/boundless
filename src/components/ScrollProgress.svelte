@@ -12,6 +12,6 @@
 
 <div
 	aria-hidden="true"
-	class="fixed inset-x-0 top-0 z-[60] h-[3px] origin-left bg-gradient-to-r from-primary-500 via-teal-400 to-indigo-400"
+	class="fixed inset-x-0 top-0 z-[60] h-[3px] origin-left bg-gradient-to-r from-primary-400 to-cyan-400"
 	style="transform: scaleX({scaleX.current});"
 ></div>

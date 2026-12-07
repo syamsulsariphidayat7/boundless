@@ -8,7 +8,7 @@
 	<title>Syamsul — Portofolio</title>
 </svelte:head>
 
-<div class="relative flex min-h-screen items-center justify-center overflow-hidden px-4">
+<div class="relative flex min-h-dvh items-center justify-center overflow-hidden px-4">
 	<div
 		aria-hidden="true"
 		class="cyber-grid pointer-events-none absolute inset-0 opacity-60 [mask-image:radial-gradient(ellipse_at_center,black,transparent_78%)]"

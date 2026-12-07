@@ -5,7 +5,7 @@
 	/**
 	 * SkillBar (port) — mode scrub: isi bar mengikuti progress scroll induk
 	 * (angka 0..1 diteruskan sebagai prop) dengan jendela stagger per bar.
-	 * Tanpa progress: animasi saat masuk viewport (transisi CSS width).
+	 * Tanpa progress: animasi saat masuk viewport (transisi CSS transform).
 	 */
 	let {
 		name,
@@ -36,16 +36,16 @@
 			<span class="font-mono text-primary-500">▸</span>
 			{name}
 		</span>
-		<span class="font-mono text-xs font-medium text-primary-600 dark:text-primary-400">
+		<span class="font-mono text-xs font-medium tabular-nums text-primary-600 dark:text-primary-400">
 			[{level}%]
 		</span>
 	</div>
 	<div class="relative h-2.5 overflow-hidden rounded-full bg-slate-100 ring-1 ring-inset ring-slate-200/70 dark:bg-slate-800/70 dark:ring-slate-700/50">
 		<div
-			style="width:{width}%; {progress === undefined
-				? `transition: width 0.9s ease-out ${index * 0.06}s;`
+			style="transform: scaleX({width / 100}); {progress === undefined
+				? `transition: transform 0.9s ease-out ${index * 0.06}s;`
 				: ''}"
-			class="relative h-full overflow-hidden rounded-full bg-gradient-to-r from-primary-600 via-teal-400 to-primary-500 transition-shadow duration-300 group-hover:shadow-[0_0_12px_rgba(20,184,166,0.5)]"
+			class="relative h-full w-full origin-left overflow-hidden rounded-full bg-gradient-to-r from-primary-600 via-teal-400 to-primary-500 transition-shadow duration-300 group-hover:shadow-[0_0_12px_rgba(20,184,166,0.5)]"
 		>
 			<span class="shimmer"></span>
 		</div>

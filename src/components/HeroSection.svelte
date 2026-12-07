@@ -81,7 +81,7 @@
 	id="start"
 	bind:this={section}
 	onmousemove={onMouseMove}
-	class="relative flex min-h-screen items-center overflow-hidden"
+	class="relative flex min-h-dvh items-center overflow-hidden"
 >
 	<!-- WebGL 3D: partikel bintang + core wireframe -->
 	{#if Starfield3D}

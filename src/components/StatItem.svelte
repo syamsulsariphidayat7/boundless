@@ -52,7 +52,7 @@
 	class="group relative text-center"
 >
 	<div style="transform: translateY({reduce ? 0 : springDrift.current}px);">
-		<span class="text-gradient block text-4xl font-bold sm:text-5xl">{value}</span>
+		<span class="text-gradient block text-4xl font-bold tabular-nums sm:text-5xl">{value}</span>
 		<span class="mt-1.5 block text-sm font-medium text-slate-500 dark:text-slate-400">{item.label}</span>
 	</div>
 </div>
