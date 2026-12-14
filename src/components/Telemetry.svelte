@@ -30,7 +30,7 @@
 	const bars = [10, 16, 8, 14, 11];
 </script>
 
-<div class="fixed bottom-5 left-5 z-30 hidden lg:block">
+<div class="fixed bottom-5 left-20 z-30 hidden lg:block">
 	<div
 		class="glass relative rounded-xl transition-all duration-300 ease-out {scrolled
 			? 'px-3 py-2'
